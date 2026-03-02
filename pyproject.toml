@@ -1,0 +1,12 @@
+[project]
+name = "desktopper"
+version = "0.1.0"
+description = "Generate .desktop files for Linux applications"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+# GUI requires system GTK3: sudo apt install python3-gi gir1.2-gtk-3.0
+
+[project.scripts]
+desktopper = "desktopper:main"
+desktopper-gui = "main:main"
